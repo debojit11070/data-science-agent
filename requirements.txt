@@ -1,0 +1,7 @@
+streamlit
+groq
+pandas
+numpy
+plotly
+ydata-profiling
+python-dotenv
